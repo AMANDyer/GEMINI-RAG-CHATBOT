@@ -1,0 +1,7 @@
+google-generativeai
+pymupdf          # ← NEW: much better PDF text extraction
+sentence-transformers
+rank-bm25
+chromadb
+streamlit
+python-dotenv
